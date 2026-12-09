@@ -7,7 +7,7 @@ document.documentElement.classList.add("js");
   // dictionary only holds the English overrides for each key.
   var i18n = {
     en: {
-      brandRole: "/ fullstack product engineer",
+      brandRole: "Fullstack Product Engineer",
       navProjects: "Projects",
       navStack: "Stack",
       navAbout: "About",
@@ -19,16 +19,17 @@ document.documentElement.classList.add("js");
       heroCtaPrimary: "View projects",
       heroCtaGhost: "Let's talk",
       cvPdf: "Resume (PDF)",
+      projectImageCaption: "MykeDev World / project image",
       sceneHint: "from idea to production",
       projEyebrow: "01 — Selected work",
       projNote: "Products in production, with the problem they solve and the decisions behind them.",
-      proj1Kicker: "01 · Own product · 2024",
+      proj1Kicker: "Own product · 2024",
       proj1Desc:
         "Resume builder that generates a CV in minutes — ATS format or styled templates — and exports it to PDF or DOCX. Free and friction-free.",
-      proj2Kicker: "02 · Team tool",
+      proj2Kicker: "Team tool",
       proj2Desc:
         "Real-time planning poker to estimate stories without distractions. Born from my own team's need.",
-      proj3Kicker: "03 · Interactive experiment",
+      proj3Kicker: "Interactive experiment",
       proj3Desc:
         "My portfolio as a 3D game: drive around a tiny planet where every place tells part of my stack, projects, and experience.",
       viewDemo: "Live demo ↗",
@@ -188,6 +189,9 @@ document.documentElement.classList.add("js");
       var target = document.querySelector(id);
       if (!target) return;
       e.preventDefault();
+      if (window.location.hash !== id) {
+        window.location.hash = id;
+      }
       // En móvil el nav está abajo (barra inferior): casi sin offset.
       var offset = window.innerWidth <= 640 ? 16 : NAV_OFFSET;
       var top =
@@ -199,6 +203,19 @@ document.documentElement.classList.add("js");
       }
     });
   });
+
+  var mobileNav = document.querySelector(".mobile-nav");
+  var heroSection = document.querySelector("#inicio");
+  if (mobileNav && heroSection) {
+    if ("IntersectionObserver" in window) {
+      var navObserver = new IntersectionObserver(function (entries) {
+        mobileNav.classList.toggle("is-visible", !entries[0].isIntersecting);
+      });
+      navObserver.observe(heroSection);
+    } else {
+      mobileNav.classList.add("is-visible");
+    }
+  }
 
   // ── Firma: se dibuja una vez al llegar a contacto ───────
   var sig = document.querySelector(".signature");

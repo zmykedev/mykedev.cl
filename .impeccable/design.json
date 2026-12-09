@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T04:25:00.000Z",
+  "title": "Design System: MykeDev",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Cobalt Blue",
+        "canonical": "#0044cc",
+        "tonalRamp": ["#00123b", "#001f66", "#003098", "#003bb3", "#0044cc", "#426ce0", "#8fa4f2", "#e6ecff"]
+      },
+      "primary-deep": {
+        "role": "primary",
+        "displayName": "Deep Cobalt",
+        "canonical": "#003098",
+        "tonalRamp": ["#001029", "#001a50", "#00236f", "#003098", "#174ab7", "#5276d0", "#a5baef", "#e5edff"]
+      },
+      "primary-soft": {
+        "role": "primary",
+        "displayName": "Pale Cobalt",
+        "canonical": "#b6c4ff",
+        "tonalRamp": ["#1d2d72", "#3b4d8a", "#5b6da4", "#8292c8", "#b6c4ff", "#cfd8ff", "#e2e8ff", "#f3f5ff"]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Signal Red",
+        "canonical": "#b51d04",
+        "tonalRamp": ["#350800", "#650e00", "#8d1500", "#b51d04", "#d84226", "#f27258", "#fab8a5", "#fff0ea"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Ink",
+        "canonical": "#0b1c30",
+        "tonalRamp": ["#050d17", "#0b1c30", "#1b2d42", "#32445a", "#50627a", "#8291a5", "#b8c2d0", "#e8edf2"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#434654",
+        "tonalRamp": ["#161720", "#2b2e3a", "#434654", "#5c6070", "#777c8c", "#989caa", "#babdc7", "#ececf0"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Cool Surface",
+        "canonical": "#f8f9ff",
+        "tonalRamp": ["#141a29", "#293145", "#4c5671", "#77819b", "#a5aec4", "#ccd3e3", "#e5eaf6", "#f8f9ff"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#262626", "#424242", "#5e5e5e", "#7a7a7a", "#999999", "#b8b8b8", "#dedede", "#ffffff"]
+      },
+      "surface-low": {
+        "role": "neutral",
+        "displayName": "Low Surface",
+        "canonical": "#eff4ff",
+        "tonalRamp": ["#121b2b", "#253247", "#435675", "#6780a7", "#91a8d0", "#b9c9e5", "#dbe5f5", "#eff4ff"]
+      },
+      "surface-mid": {
+        "role": "neutral",
+        "displayName": "Raised Surface",
+        "canonical": "#e5eeff",
+        "tonalRamp": ["#111b2e", "#233550", "#3c587f", "#5c79a0", "#839abd", "#b0c1db", "#d1ddee", "#e5eeff"]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "canonical": "#c4c5d7",
+        "tonalRamp": ["#242632", "#404252", "#5d6072", "#7e8194", "#a1a4b5", "#c4c5d7", "#e2e3ec", "#f4f4f8"]
+      },
+      "dark": {
+        "role": "neutral",
+        "displayName": "Night Navy",
+        "canonical": "#031427",
+        "tonalRamp": ["#01070c", "#031427", "#0b2034", "#183149", "#2f4a62", "#5c7489", "#9bafc0", "#e7edf3"]
+      },
+      "dark-mid": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "#102034",
+        "tonalRamp": ["#08101a", "#102034", "#1b3047", "#2d455e", "#4c657d", "#7890a7", "#afbece", "#e9eef4"]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Reverse Text",
+        "canonical": "#eaf1ff",
+        "tonalRamp": ["#182232", "#303d54", "#4b5a76", "#6b7c9c", "#95a4c0", "#bfcbe1", "#dee6f5", "#eaf1ff"]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Reverse Muted",
+        "canonical": "#c4c5d7",
+        "tonalRamp": ["#242632", "#404252", "#5d6072", "#7e8194", "#a1a4b5", "#c4c5d7", "#e2e3ec", "#f4f4f8"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero statement and expressive section headings."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and biography headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names and compact section labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Project, stack, and experience copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Short status, date, navigation, and footer metadata."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "150ms ease-out",
+        "purpose": "Button and navigation color states."
+      },
+      {
+        "name": "image-hover",
+        "value": "260ms ease-out",
+        "purpose": "Small scale response on the authentic project image."
+      },
+      {
+        "name": "mobile-nav-transition",
+        "value": "180ms ease-out",
+        "purpose": "Mobile navigation reveal after the hero leaves view."
+      },
+      {
+        "name": "signature-draw",
+        "value": "cubic-bezier(0.55, 0.1, 0.35, 1)",
+        "purpose": "Sequential inline-signature path drawing."
+      },
+      {
+        "name": "in-page-scroll",
+        "value": "900ms ease-in-out-cubic",
+        "purpose": "In-page navigation; disabled when reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      { "name": "lg", "value": "900px" },
+      { "name": "md", "value": "760px" },
+      { "name": "sm", "value": "420px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Hero Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Cobalt action link for the selected projects.",
+      "html": "<a class='ds-button-primary' href='#proyectos'>Ver proyectos</a>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid transparent;border-radius:8px;background:var(--primary);color:#fff;font-family:var(--font-body);font-size:13px;font-weight:600;text-decoration:none;transition:background-color 150ms ease-out,color 150ms ease-out}.ds-button-primary:hover{background:var(--primary-deep);color:#fff}.ds-button-primary:focus-visible{outline:3px solid var(--primary);outline-offset:4px}"
+    },
+    {
+      "name": "Secondary Hero Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet bordered action beside the primary project link.",
+      "html": "<a class='ds-button-secondary' href='#contacto'>Conversemos</a>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid var(--outline);border-radius:8px;background:#fff;color:var(--ink);font-family:var(--font-body);font-size:13px;font-weight:600;text-decoration:none;transition:background-color 150ms ease-out,color 150ms ease-out}.ds-button-secondary:hover{background:var(--surface-low);color:var(--ink)}.ds-button-secondary:focus-visible{outline:3px solid var(--primary);outline-offset:4px}"
+    },
+    {
+      "name": "Email Action",
+      "kind": "button",
+      "refersTo": "button-email",
+      "description": "Direct mail link on the dark contact field.",
+      "html": "<a class='ds-button-email' href='mailto:zmaikol399@gmail.com'>zmaikol399@gmail.com</a>",
+      "css": ".ds-button-email{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid transparent;border-radius:8px;background:#fff;color:var(--ink);font-family:var(--font-body);font-size:13px;font-weight:600;text-decoration:none;transition:background-color 150ms ease-out,color 150ms ease-out}.ds-button-email:hover{background:var(--surface-mid);color:var(--ink)}.ds-button-email:focus-visible{outline:3px solid var(--primary-soft);outline-offset:4px}"
+    },
+    {
+      "name": "Footer Outline Action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Outlined social or document link on the navy contact field.",
+      "html": "<a class='ds-button-outline' href='https://github.com/zmykedev'>GitHub</a>",
+      "css": ".ds-button-outline{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid #58677b;border-radius:8px;background:var(--dark);color:var(--dark-ink);font-family:var(--font-body);font-size:13px;font-weight:600;text-decoration:none;transition:background-color 150ms ease-out,border-color 150ms ease-out}.ds-button-outline:hover{border-color:var(--primary-soft);background:var(--dark-mid);color:#fff}.ds-button-outline:focus-visible{outline:3px solid var(--primary-soft);outline-offset:4px}"
+    },
+    {
+      "name": "Project Register Row",
+      "kind": "custom",
+      "refersTo": "project-row",
+      "description": "Open project entry with metadata, copy, and actions.",
+      "html": "<article class='ds-project-row'><span class='ds-project-meta'>Producto propio · 2024</span><div><h3>Fast CV</h3><p>Constructor de currículums que exporta a PDF o DOCX.</p></div><a href='https://fast-cv.netlify.app/'>Ver demo</a></article>",
+      "css": ".ds-project-row{display:grid;grid-template-columns:minmax(120px,3fr) minmax(0,6fr) minmax(110px,3fr);gap:24px;padding:30px 0;border-bottom:1px solid var(--outline);background:var(--surface);color:var(--ink);font-family:var(--font-body)}.ds-project-row h3{margin:0 0 8px;font-size:22px;font-weight:600}.ds-project-row p{margin:0;color:var(--muted);line-height:1.65}.ds-project-meta{font-family:var(--font-label);font-size:10px;color:var(--primary)}.ds-project-row a{color:var(--primary);font-size:13px;font-weight:600}.ds-project-row:target{padding-inline:16px;background:var(--surface-low)}@media(max-width:760px){.ds-project-row{grid-template-columns:1fr;gap:14px}}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Compact links in the sticky light header.",
+      "html": "<nav class='ds-nav' aria-label='Principal'><a href='#proyectos'>Proyectos</a><a href='#stack'>Stack</a><a href='#sobre-mi'>Sobre mí</a><a href='#contacto'>Contacto</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:24px;font-family:var(--font-body)}.ds-nav a{color:var(--muted);font-size:14px;font-weight:600;text-decoration:none;transition:color 150ms ease-out}.ds-nav a:hover{color:var(--ink)}.ds-nav a:focus-visible{outline:3px solid var(--primary);outline-offset:4px}@media(max-width:760px){.ds-nav{display:none}}"
+    },
+    {
+      "name": "Mobile Section Navigation",
+      "kind": "nav",
+      "refersTo": "mobile-navigation",
+      "description": "Fixed bottom links for section navigation on narrow screens.",
+      "html": "<nav class='ds-mobile-nav' aria-label='Navegación móvil'><a href='#proyectos'>Proyectos</a><a href='#stack'>Stack</a><a href='#sobre-mi'>Sobre mí</a><a href='#contacto'>Contacto</a></nav>",
+      "css": ".ds-mobile-nav{display:flex;justify-content:space-around;gap:2px;padding:4px;border:1px solid #58677b;border-radius:8px;background:var(--dark)}.ds-mobile-nav a{display:flex;min-height:44px;align-items:center;justify-content:center;padding:0 8px;border-radius:4px;color:var(--dark-ink);font-family:var(--font-body);font-size:11px;text-decoration:none}.ds-mobile-nav a:hover{background:var(--dark-mid);color:#fff}.ds-mobile-nav a:focus-visible{outline:3px solid var(--primary-soft);outline-offset:4px}@media(min-width:761px){.ds-mobile-nav{display:none}}"
+    },
+    {
+      "name": "Language Switch",
+      "kind": "custom",
+      "refersTo": "language-control",
+      "description": "Two-option language control with a filled selected state.",
+      "html": "<div class='ds-language' role='group' aria-label='Idioma'><button aria-pressed='true'>ES</button><button aria-pressed='false'>EN</button></div>",
+      "css": ".ds-language{display:inline-flex;overflow:hidden;border:1px solid var(--outline);border-radius:8px;background:#fff}.ds-language button{min-width:44px;min-height:40px;padding:0 10px;border:0;background:transparent;color:var(--muted);font:400 11px var(--font-label)}.ds-language button[aria-pressed='true']{background:var(--dark);color:var(--dark-ink)}.ds-language button:focus-visible{position:relative;z-index:1;outline:3px solid var(--primary);outline-offset:-2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Blue Editorial Register",
+    "overview": "The portfolio pairs a large, literary statement with the practical evidence a hiring team or freelance client needs. Baskervville gives the opening a distinctive voice; compact sans-serif and mono details keep project facts easy to scan. The overall atmosphere is crisp and open rather than ornamental.\n\nLight blue-white surfaces carry most of the page, strong blue marks actions and emphasis, and a restrained red identifies availability. The contact section reverses into a deep navy field. Project entries remain open rows rather than cards, with the authentic MykeDev World image used only beside its own record.",
+    "keyCharacteristics": [
+      "High-contrast blue, pale surfaces, and deep navy contact field",
+      "Expressive serif display paired with practical sans and mono roles",
+      "Open project register separated by thin rules, not card containers",
+      "A clear two-column hero that stacks for mobile"
+    ],
+    "rules": [
+      {
+        "name": "The Two-Accent Rule",
+        "body": "Blue owns actions and emphasis; red is reserved for availability and small status labels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif-to-Sans Rule",
+        "body": "Baskervville carries statements and section headings; descriptions and controls stay in Bricolage Grotesque.",
+        "section": "typography"
+      },
+      {
+        "name": "The Open Register Rule",
+        "body": "Keep projects as full-width editorial rows; do not wrap each entry in a floating card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use blue for primary actions and emphasis, and red only for status details.",
+      "Do keep Baskervville in display roles and Bricolage Grotesque in body and controls.",
+      "Do keep project information in open, rule-separated rows.",
+      "Do preserve clear keyboard focus on both light and dark surfaces."
+    ],
+    "donts": [
+      "Don't turn the project register into repeated cards or add decorative shadows.",
+      "Don't add gradients or extra accent colors that compete with the blue and red roles.",
+      "Don't use the display serif for dense project descriptions or metadata."
+    ]
+  }
+}

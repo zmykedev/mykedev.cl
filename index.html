@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f9ff" />
     <title>MykeDev · Maikol Zapata, Fullstack Product Engineer en Santiago</title>
     <meta
       name="description"
@@ -58,17 +59,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Bricolage+Grotesque:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
-      <div class="wrap header-inner">
-        <a href="#inicio" class="brand">
-          <span class="brand-name">mykedev<span class="accent">.</span>cl</span>
-          <span class="brand-role mono" data-i18n="brandRole">/ fullstack product engineer</span>
+      <div class="container header-inner">
+        <a class="brand" href="#inicio">
+          <span class="brand-name">mykedev.cl</span>
+          <span class="brand-role mono" data-i18n="brandRole">Fullstack Product Engineer</span>
         </a>
         <nav class="main-nav" aria-label="Principal">
           <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
@@ -76,7 +77,7 @@
           <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
           <a href="#contacto" data-i18n="navContact">Contacto</a>
         </nav>
-        <div class="lang-switch" role="group" aria-label="Idioma" data-active="es">
+        <div class="lang-switch" role="group" aria-label="Idioma">
           <button type="button" class="lang-opt mono" data-lang="es" aria-pressed="true">ES</button>
           <button type="button" class="lang-opt mono" data-lang="en" aria-pressed="false">EN</button>
         </div>
@@ -84,265 +85,205 @@
     </header>
 
     <main>
-      <!-- HERO -->
-      <section id="inicio" class="wrap hero">
-        <div class="hero-text">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="heroStatus">Disponible para freelance y remoto · Santiago, Chile</span>
-          </div>
-          <h1 data-i18n-html="heroTitle">
-            Construyo productos que <em>simplemente</em> funcionan.
-          </h1>
-          <p class="lead" data-i18n="heroDesc">
-            Fullstack con más de cinco años llevando productos de la idea a
-            producción, desde la base de datos hasta el pixel. Código limpio,
-            rendimiento y experiencias que la gente realmente quiere usar.
+      <section id="inicio" class="hero container">
+        <div class="hero-copy">
+          <h1 data-i18n-html="heroTitle">Construyo productos que <em>simplemente</em> funcionan.</h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            Fullstack con más de cinco años llevando productos de la idea a producción, desde la base de datos hasta el pixel. Código limpio, rendimiento y experiencias que la gente realmente quiere usar.
+          </p>
+        </div>
+        <aside class="hero-aside" aria-label="Contacto y enlaces">
+          <p class="hero-person">Maikol Zapata <span>·</span> <span data-i18n="brandRole">Fullstack Product Engineer</span></p>
+          <p class="hero-status mono" data-i18n="heroStatus">
+            Disponible para freelance y remoto · Santiago, Chile
           </p>
           <div class="hero-actions">
-            <a href="#proyectos" class="btn btn-solid">
+            <a class="button button-primary" href="#proyectos">
               <span data-i18n="heroCtaPrimary">Ver proyectos</span>
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6" /></svg>
             </a>
-            <a href="#contacto" class="btn btn-outline" data-i18n="heroCtaGhost">Conversemos</a>
-            <span class="divider-v" aria-hidden="true"></span>
-            <div class="hero-links">
-              <a href="https://github.com/zmykedev" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://www.linkedin.com/in/maikolzapata" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="CV_Maikol_Zapata_FullStack.pdf" target="_blank" rel="noopener" data-i18n="cvPdf">CV (PDF)</a>
-            </div>
+            <a class="button button-secondary" href="#contacto" data-i18n="heroCtaGhost">Conversemos</a>
           </div>
-        </div>
-
-        <figure class="hero-scene grid-bg" aria-hidden="true">
-          <span class="scene-label mono">hero.scene</span>
-          <div class="cube-stage">
-            <div class="cube">
-              <span class="face f1"></span><span class="face f2"></span>
-              <span class="face f3"></span><span class="face f4"></span>
-              <span class="face f5"></span><span class="face f6"></span>
-              <span class="core"></span>
-            </div>
+          <div class="hero-links mono">
+            <a href="https://github.com/zmykedev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/maikolzapata" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="CV_Maikol_Zapata_FullStack.pdf" target="_blank" rel="noopener noreferrer" data-i18n="cvPdf">CV (PDF)</a>
           </div>
-          <div class="scene-foot mono">
-            <span>three.js · webgl · css3d</span>
-            <span data-i18n="sceneHint">de la idea a producción</span>
-          </div>
-        </figure>
+        </aside>
       </section>
 
-      <!-- PROJECTS -->
-      <section id="proyectos" class="band">
-        <div class="wrap section">
-          <div class="section-head split">
-            <div class="section-title">
-              <span class="eyebrow mono" data-i18n="projEyebrow">01 — Trabajo seleccionado</span>
-              <h2 data-i18n="navProjects">Proyectos</h2>
-            </div>
-            <p class="section-note" data-i18n="projNote">
-              Productos en producción, con el problema que resuelven y las decisiones detrás.
-            </p>
-          </div>
+      <section id="proyectos" class="section container">
+        <div class="section-heading">
+          <h2 data-i18n="navProjects">Proyectos</h2>
+          <p data-i18n="projNote">
+            Productos en producción, con el problema que resuelven y las decisiones detrás.
+          </p>
+        </div>
 
-          <article class="card feature">
-            <div class="browser">
-              <div class="browser-bar">
-                <span></span><span></span><span></span>
-                <span class="browser-url mono">fast-cv.netlify.app</span>
-              </div>
-              <a class="browser-body" href="https://fast-cv.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir Fast CV">
-                <div class="mock-doc" aria-hidden="true">
-                  <span class="l w60 strong"></span><span class="l w40"></span>
-                  <span class="gap"></span>
-                  <span class="l w90"></span><span class="l w80"></span><span class="l w85"></span>
-                  <span class="gap"></span>
-                  <span class="l w30 strong"></span><span class="l w90"></span><span class="l w70"></span>
-                  <div class="mock-badges"><span>PDF</span><span>DOCX</span><span>ATS ✓</span></div>
-                </div>
-              </a>
+        <div class="project-list">
+          <article class="project-row" id="fast-cv">
+            <div class="project-meta mono">
+              <span class="project-kind" data-i18n="proj1Kicker">Producto propio · 2024</span>
+              <span>fast-cv.netlify.app</span>
             </div>
-            <div class="feature-body">
-              <span class="eyebrow mono" data-i18n="proj1Kicker">01 · Producto propio · 2024</span>
+            <div class="project-copy">
               <h3>Fast CV</h3>
               <p data-i18n="proj1Desc">
-                Constructor de currículums que genera un CV en minutos, en formato
-                ATS o con plantillas de diseño, y lo exporta a PDF o DOCX. Gratis
-                y sin fricción.
+                Constructor de currículums que genera un CV en minutos, en formato ATS o con plantillas de diseño, y lo exporta a PDF o DOCX. Gratis y sin fricción.
               </p>
-              <div class="tags">
-                <span class="tag mono">React</span><span class="tag mono">PDF</span>
-                <span class="tag mono">DOCX</span><span class="tag mono">ATS</span>
-              </div>
-              <div class="card-links">
-                <a href="https://fast-cv.netlify.app/" target="_blank" rel="noopener" data-i18n="viewDemo">Ver demo ↗</a>
-                <a href="https://github.com/zmykedev" target="_blank" rel="noopener" data-i18n="viewCode">Código ↗</a>
-              </div>
+              <p class="project-stack mono">React · PDF · DOCX · ATS</p>
+            </div>
+            <div class="project-actions">
+              <a href="https://fast-cv.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="viewDemo">Ver demo ↗</a>
+              <a href="https://github.com/zmykedev" target="_blank" rel="noopener noreferrer" data-i18n="viewCode">Código ↗</a>
             </div>
           </article>
 
-          <div class="cards-grid">
-            <article class="card">
-              <a class="shot" href="https://focuspoker.netlify.app/" target="_blank" rel="noopener" aria-label="Abrir Focus Poker">
-                <div class="mock-cards" aria-hidden="true">
-                  <span>3</span><span class="up">5</span><span>8</span>
-                </div>
-              </a>
-              <span class="eyebrow mono" data-i18n="proj2Kicker">02 · Herramienta de equipo</span>
+          <article class="project-row" id="focus-poker">
+            <div class="project-meta mono">
+              <span class="project-kind" data-i18n="proj2Kicker">Herramienta de equipo</span>
+              <span>focuspoker.netlify.app</span>
+            </div>
+            <div class="project-copy">
               <h3>Focus Poker</h3>
               <p data-i18n="proj2Desc">
-                Planning poker en tiempo real para estimar historias sin
-                distracciones. Nació de una necesidad de mi propio equipo.
+                Planning poker en tiempo real para estimar historias sin distracciones. Nació de una necesidad de mi propio equipo.
               </p>
-              <div class="tags">
-                <span class="tag mono">React</span><span class="tag mono">WebSockets</span>
-                <span class="tag mono">Realtime</span><span class="tag mono">Scrum</span>
-              </div>
-              <div class="card-links">
-                <a href="https://focuspoker.netlify.app/" target="_blank" rel="noopener" data-i18n="viewDemo">Ver demo ↗</a>
-                <a href="https://github.com/zmykedev" target="_blank" rel="noopener" data-i18n="viewCode">Código ↗</a>
-              </div>
-            </article>
+              <p class="project-stack mono">React · WebSockets · Realtime · Scrum</p>
+            </div>
+            <div class="project-actions">
+              <a href="https://focuspoker.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="viewDemo">Ver demo ↗</a>
+              <a href="https://github.com/zmykedev" target="_blank" rel="noopener noreferrer" data-i18n="viewCode">Código ↗</a>
+            </div>
+          </article>
 
-            <article class="card dark">
-              <a class="shot shot-img" href="https://mykesworld.netlify.app/" target="_blank" rel="noopener" aria-label="Jugar MykeDev World">
+          <article class="project-row" id="mykedev-world">
+            <div class="project-meta mono">
+              <span class="project-kind" data-i18n="proj3Kicker">Experimento interactivo</span>
+              <a class="project-image" href="https://mykesworld.netlify.app/" target="_blank" rel="noopener noreferrer">
                 <picture>
                   <source srcset="assets/mykedev-world.webp" type="image/webp" />
-                  <img src="assets/mykedev-world.jpg" width="960" height="540" loading="lazy" alt="Auto recorriendo el planeta de MykeDev World, con el edificio MykeDev HQ y el monolito de Claude" />
+                  <img
+                    src="assets/mykedev-world.jpg"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    alt="Auto recorriendo el planeta de MykeDev World, con el edificio MykeDev HQ y el monolito de Claude"
+                  />
                 </picture>
-                <span class="play-badge mono" aria-hidden="true">▶ <span data-i18n="playBadge">Jugar</span></span>
               </a>
-              <span class="eyebrow mono soft" data-i18n="proj3Kicker">03 · Experimento interactivo</span>
+            </div>
+            <div class="project-copy">
               <h3>MykeDev World</h3>
               <p data-i18n="proj3Desc">
-                Mi portfolio como juego 3D: recorres un pequeño planeta en auto y
-                cada lugar cuenta una parte de mi stack, mis proyectos y mi
-                experiencia.
+                Mi portfolio como juego 3D: recorres un pequeño planeta en auto y cada lugar cuenta una parte de mi stack, mis proyectos y mi experiencia.
               </p>
-              <div class="tags">
-                <span class="tag mono">Three.js</span><span class="tag mono">WebGL</span>
-                <span class="tag mono">GLSL</span>
-              </div>
-              <div class="card-links">
-                <a href="https://mykesworld.netlify.app/" target="_blank" rel="noopener" data-i18n="playNow">Jugar ↗</a>
-              </div>
-            </article>
+              <p class="project-stack mono">Three.js · WebGL · GLSL</p>
+            </div>
+            <div class="project-actions">
+              <a href="https://mykesworld.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="playNow">Jugar ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section section-stack container">
+        <div class="section-heading">
+          <h2>Stack</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-column">
+            <h3>Frontend</h3>
+            <p>React · Next.js · TypeScript · HTML · CSS</p>
+            <span data-i18n="stackFrontNote">Usado en Fast CV, Focus Poker y OTIC</span>
+          </div>
+          <div class="stack-column">
+            <h3 data-i18n="stackBackTitle">Backend y datos</h3>
+            <p>Node.js · GraphQL · Python · PostgreSQL · Redis</p>
+            <span data-i18n="stackBackNote">APIs, modelos de datos y tiempo real</span>
+          </div>
+          <div class="stack-column">
+            <h3 data-i18n="stackInfraTitle">Infra y 3D</h3>
+            <p>Docker · AWS · Three.js</p>
+            <span data-i18n="stackInfraNote">Contenedores, despliegue y experiencias WebGL</span>
           </div>
         </div>
       </section>
 
-      <!-- STACK -->
-      <section id="stack" class="band">
-        <div class="wrap section">
-          <div class="section-title">
-            <span class="eyebrow mono" data-i18n="stackEyebrow">02 — Herramientas</span>
-            <h2>Stack</h2>
-          </div>
-          <div class="stack-grid">
-            <div class="stack-col">
-              <h3>Frontend</h3>
-              <p class="stack-list">React · Next.js · TypeScript · HTML · CSS</p>
-              <p class="stack-note" data-i18n="stackFrontNote">Usado en Fast CV, Focus Poker y OTIC</p>
-            </div>
-            <div class="stack-col">
-              <h3 data-i18n="stackBackTitle">Backend y datos</h3>
-              <p class="stack-list">Node.js · GraphQL · Python · PostgreSQL · Redis</p>
-              <p class="stack-note" data-i18n="stackBackNote">APIs, modelos de datos y tiempo real</p>
-            </div>
-            <div class="stack-col">
-              <h3 data-i18n="stackInfraTitle">Infra y 3D</h3>
-              <p class="stack-list">Docker · AWS · Three.js</p>
-              <p class="stack-note" data-i18n="stackInfraNote">Contenedores, despliegue y experiencias WebGL</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ABOUT -->
-      <section id="sobre-mi" class="band">
-        <div class="wrap section about">
-          <div class="about-text">
-            <span class="eyebrow mono" data-i18n="aboutEyebrow">03 — Sobre mí</span>
-            <h2 class="h2-sm" data-i18n="aboutTitle">De la ingeniería en maquinaria al software.</h2>
-            <p data-i18n="aboutP1">
-              Estudié Ingeniería en Maquinaria, Vehículos y Sistemas Electrónicos
-              y terminé construyendo productos web. Empecé por las interfaces, así
-              que leo los diseños de forma particular: los estructuro mentalmente
-              antes de traducirlos a código limpio y mantenible.
-            </p>
-            <p data-i18n="aboutP2">
-              Pruebo cada flujo pensando como el cliente que lo va a usar. Fuera
-              del código: viajes, deporte y buen café.
-            </p>
-          </div>
-          <div class="about-side">
-            <span class="side-label mono" data-i18n="aboutExpTitle">EXPERIENCIA</span>
-            <ul class="timeline">
-              <li>
-                <span class="tl-date mono" data-i18n="exp1Date">2023 — hoy</span>
-                <div><strong data-i18n="exp1Role">Desarrollador Full Stack</strong><span>OTIC · Cámara Chilena de la Construcción</span></div>
-              </li>
-              <li>
-                <span class="tl-date mono">2022 — 2023</span>
-                <div><strong data-i18n="exp2Role">Desarrollador Frontend</strong><span>PROYECTE</span></div>
-              </li>
-              <li>
-                <span class="tl-date mono">2022 — 2023</span>
-                <div><strong data-i18n-html="exp3Role">Desarrollador Freelance <em>(en paralelo)</em></strong><span>XBrein</span></div>
-              </li>
-            </ul>
-
-            <details class="edu">
-              <summary data-i18n="eduToggle">Educación y certificaciones →</summary>
-              <ul class="timeline compact">
-                <li>
-                  <span class="tl-date mono">2017 — 2020</span>
-                  <div><strong>INACAP</strong><span data-i18n="edu1Field">Ingeniería en Maquinaria, Vehículos y Sistemas Electrónicos</span></div>
-                </li>
-                <li><span class="tl-date mono">2026</span><div><strong>Version Control</strong><span>Meta</span></div></li>
-                <li><span class="tl-date mono">2026</span><div><strong>Programming with JavaScript</strong><span>Meta</span></div></li>
-                <li><span class="tl-date mono">2025</span><div><strong>Introduction to Front-End Development</strong><span>Coursera</span></div></li>
-                <li><span class="tl-date mono">2021</span><div><strong>Web Fundamentals HTML, CSS, JS</strong><span>Coding Dojo</span></div></li>
-                <li><span class="tl-date mono">2021</span><div><strong data-i18n="cert5">Desarrollador Full-Stack Python</strong><span>Coding Dojo</span></div></li>
-              </ul>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contacto" class="contact">
-        <div class="wrap contact-inner">
-          <h2 data-i18n-html="contactTitle">Trabajemos <em>juntos.</em></h2>
-          <p data-i18n="contactDesc">
-            Disponible para proyectos freelance, colaboraciones y posiciones
-            remotas. Respondo en menos de 24 horas.
+      <section id="sobre-mi" class="section section-about container">
+        <div class="about-copy">
+          <h2 data-i18n="aboutTitle">De la ingeniería en maquinaria al software.</h2>
+          <p data-i18n="aboutP1">
+            Estudié Ingeniería en Maquinaria, Vehículos y Sistemas Electrónicos y terminé construyendo productos web. Empecé por las interfaces, así que leo los diseños de forma particular: los estructuro mentalmente antes de traducirlos a código limpio y mantenible.
           </p>
-          <div class="contact-links">
-            <a class="btn btn-light" href="mailto:zmaikol399@gmail.com">zmaikol399@gmail.com</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/maikolzapata" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a class="btn btn-ghost" href="https://github.com/zmykedev" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="btn btn-ghost" href="CV_Maikol_Zapata_FullStack.pdf" target="_blank" rel="noopener" data-i18n="contactResume">Descargar CV</a>
-          </div>
-          <div class="signoff">
-            <svg class="signature" viewBox="0 0 340 140" fill="none" role="img" aria-label="Firma de Maikol: Myke">
-              <path pathLength="1" style="--dur:.72s;--delay:0s" d="M20 110 C30 70 40 40 48 30 C52 60 56 85 62 95 C70 70 80 45 90 32 C92 60 94 90 98 112" />
-              <path pathLength="1" style="--dur:.72s;--delay:.82s" d="M110 70 C112 90 118 98 126 92 C132 86 134 76 134 68 C134 95 130 125 116 130 C106 133 104 120 116 112 C128 104 140 98 150 90" />
-              <path pathLength="1" style="--dur:.32s;--delay:1.64s" d="M168 28 C166 60 162 90 158 112" />
-              <path pathLength="1" style="--dur:.48s;--delay:2.06s" d="M160 92 C172 72 188 66 184 80 C180 90 168 92 164 92 C176 96 184 108 196 108" />
-              <path pathLength="1" style="--dur:.48s;--delay:2.64s" d="M204 94 C218 92 230 84 226 74 C222 66 208 70 206 86 C204 102 220 110 240 100" />
-              <path class="swash" pathLength="1" style="--dur:.56s;--delay:3.22s" d="M20 128 C110 120 220 118 320 112" />
-            </svg>
-            <span class="signoff-name">Maikol Zapata</span>
-          </div>
-          <footer class="site-footer mono">
-            <span>© 2026 Maikol Zapata</span>
-            <span>Santiago, Chile</span>
-          </footer>
+          <p data-i18n="aboutP2">
+            Pruebo cada flujo pensando como el cliente que lo va a usar. Fuera del código: viajes, deporte y buen café.
+          </p>
+        </div>
+
+        <div class="about-history">
+          <h3 class="eyebrow mono" data-i18n="aboutExpTitle">EXPERIENCIA</h3>
+          <ul class="timeline">
+            <li>
+              <span class="timeline-date mono" data-i18n="exp1Date">2023 — hoy</span>
+              <div><strong data-i18n="exp1Role">Desarrollador Full Stack</strong><span>OTIC · Cámara Chilena de la Construcción</span></div>
+            </li>
+            <li>
+              <span class="timeline-date mono">2022 — 2023</span>
+              <div><strong data-i18n="exp2Role">Desarrollador Frontend</strong><span>PROYECTE</span></div>
+            </li>
+            <li>
+              <span class="timeline-date mono">2022 — 2023</span>
+              <div><strong data-i18n-html="exp3Role">Desarrollador Freelance <em>(en paralelo)</em></strong><span>XBrein</span></div>
+            </li>
+          </ul>
+          <details class="education">
+            <summary data-i18n="eduToggle">Educación y certificaciones →</summary>
+            <ul class="timeline timeline-compact">
+              <li><span class="timeline-date mono">2017 — 2020</span><div><strong>INACAP</strong><span data-i18n="edu1Field">Ingeniería en Maquinaria, Vehículos y Sistemas Electrónicos</span></div></li>
+              <li><span class="timeline-date mono">2026</span><div><strong>Version Control</strong><span>Meta</span></div></li>
+              <li><span class="timeline-date mono">2026</span><div><strong>Programming with JavaScript</strong><span>Meta</span></div></li>
+              <li><span class="timeline-date mono">2025</span><div><strong>Introduction to Front-End Development</strong><span>Coursera</span></div></li>
+              <li><span class="timeline-date mono">2021</span><div><strong>Web Fundamentals HTML, CSS, JS</strong><span>Coding Dojo</span></div></li>
+              <li><span class="timeline-date mono">2021</span><div><strong data-i18n="cert5">Desarrollador Full-Stack Python</strong><span>Coding Dojo</span></div></li>
+            </ul>
+          </details>
         </div>
       </section>
     </main>
 
-    <!-- Mobile bottom nav -->
+    <footer id="contacto" class="contact-footer">
+      <div class="container contact-inner">
+        <div class="contact-heading">
+          <h2 data-i18n-html="contactTitle">Trabajemos <em>juntos.</em></h2>
+          <p data-i18n="contactDesc">
+            Disponible para proyectos freelance, colaboraciones y posiciones remotas. Respondo en menos de 24 horas.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a class="button button-email" href="mailto:zmaikol399@gmail.com">zmaikol399@gmail.com</a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/maikolzapata" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="button button-outline" href="https://github.com/zmykedev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="button button-outline" href="CV_Maikol_Zapata_FullStack.pdf" target="_blank" rel="noopener noreferrer" data-i18n="contactResume">Descargar CV</a>
+        </div>
+        <div class="signoff">
+          <svg class="signature" viewBox="0 0 340 140" fill="none" role="img" aria-label="Firma de Maikol: Myke">
+            <path pathLength="1" style="--dur:.72s;--delay:0s" d="M20 110 C30 70 40 40 48 30 C52 60 56 85 62 95 C70 70 80 45 90 32 C92 60 94 90 98 112" />
+            <path pathLength="1" style="--dur:.72s;--delay:.82s" d="M110 70 C112 90 118 98 126 92 C132 86 134 76 134 68 C134 95 130 125 116 130 C106 133 104 120 116 112 C128 104 140 98 150 90" />
+            <path pathLength="1" style="--dur:.32s;--delay:1.64s" d="M168 28 C166 60 162 90 158 112" />
+            <path pathLength="1" style="--dur:.48s;--delay:2.06s" d="M160 92 C172 72 188 66 184 80 C180 90 168 92 164 92 C176 96 184 108 196 108" />
+            <path pathLength="1" style="--dur:.48s;--delay:2.64s" d="M204 94 C218 92 230 84 226 74 C222 66 208 70 206 86 C204 102 220 110 240 100" />
+            <path class="signature-swash" pathLength="1" style="--dur:.56s;--delay:3.22s" d="M20 128 C110 120 220 118 320 112" />
+          </svg>
+          <span>Maikol Zapata</span>
+        </div>
+        <div class="site-footer mono">
+          <span>© 2026 Maikol Zapata</span>
+          <span>Santiago, Chile</span>
+        </div>
+      </div>
+    </footer>
+
     <nav class="mobile-nav" aria-label="Navegación móvil">
       <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
       <a href="#stack" data-i18n="navStack">Stack</a>
